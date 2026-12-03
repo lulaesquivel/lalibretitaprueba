@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desafíos con IA para emprendedores: pedidos listos para copiar | La Libretita</title>
+<meta name="description" content="15 desafíos cortos para usar ChatGPT, Gemini o Meta AI en tu emprendimiento: presupuestos, clientes, gastos, posteos y organización. Completás tus datos y copiás el pedido. Gratis.">
+<link rel="canonical" href="https://lalibretita.com/herramientas/desafios-ia.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lalibretita.com/herramientas/desafios-ia.html">
+<meta property="og:title" content="Desafíos con IA para emprendedores — La Libretita">
+<meta property="og:description" content="Pedidos listos para copiar y usar la IA en el día a día de tu negocio. Gratis, desde el celular.">
+<meta property="og:locale" content="es_AR">
+<meta name="theme-color" content="#E9E2D3">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Desafíos con IA para emprendedores", "url": "https://lalibretita.com/herramientas/desafios-ia.html", "inLanguage": "es-AR", "description": "15 desafíos con pedidos listos para copiar y usar la inteligencia artificial en tu emprendimiento: presupuestos, clientes, números, redes y organización.", "isPartOf": {"@type": "WebSite", "name": "La Libretita", "url": "https://lalibretita.com"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,100;1,9..144,400..700,100&family=Schibsted+Grotesk:wght@400;500;600;700&family=Archivo+Narrow:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* La Libretita — sistema de diseño: tinta, superficie, celeste, rosa, coral, manteca, amarillo */
+:root{--fondo:#E9E2D3;--sup:#FBF9F4;--arena:#E6DFD0;--tinta:#1B2A4A;--suave:#4A5470;
+  --celeste:#A9C8E8;--rosa:#F0A9D2;--coral:#FF8A6B;--manteca:#EDE77E;--amarillo:#F1EA86;--tomate:#C8421C;--verde:#2F6B4A;
+  --b:1.5px solid var(--tinta);--titulos:'Fraunces',Georgia,serif;--texto:'Schibsted Grotesk',system-ui,sans-serif;--etiqueta:'Archivo Narrow','Arial Narrow',sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fondo);color:var(--tinta);font-family:var(--texto);line-height:1.55;overflow-x:clip}
+.ancho{max-width:820px;margin:0 auto;padding:0 18px}
+.hoja{max-width:860px;margin:clamp(0px,2.5vw,32px) auto;background:var(--sup);border-radius:8px;overflow:hidden}
+a{color:var(--tinta)}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+
+/* menú de marca */
+.marca{display:flex;align-items:center;gap:14px;border:var(--b);border-radius:999px;background:var(--arena);padding:6px 6px 6px 20px;margin:18px 18px 0}
+.logo{font-family:'Pinyon Script',cursive;font-size:32px;line-height:1.1;color:var(--amarillo);-webkit-text-stroke:1.5px var(--tinta);paint-order:stroke fill;text-decoration:none;white-space:nowrap}
+.marca .linea{flex:1;height:1.5px;background:var(--tinta)}
+.marca .pill{border:var(--b);border-radius:999px;padding:6px 14px;font-size:13px;background:var(--sup);white-space:nowrap}
+
+/* tapa */
+.tapa{margin:14px 18px 0;background:var(--celeste);border:var(--b);border-radius:24px;padding:14px}
+.tapa .ancho{background:var(--sup);border:var(--b);border-radius:16px;padding:26px 22px}
+.kicker{font-family:var(--etiqueta);font-size:15px;font-weight:500;text-transform:uppercase;margin:0 0 10px}
+h1{font-family:var(--titulos);font-variation-settings:'SOFT' 100;font-weight:600;font-size:clamp(34px,7.4vw,56px);line-height:1;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+.barra{display:none}
+.intro{font-size:16.5px;margin:0;max-width:560px}
+
+/* vistas */
+body.en-seccion .tapa,body.en-seccion #menu{display:none}
+section.h{display:none}
+section.h.activa{display:block}
+body:not(.en-seccion) .barra-sup{display:none}
+
+/* menú de herramientas */
+#menu{padding:22px 0 40px}
+#menu .num{margin-bottom:14px}
+.grilla{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))}
+.grilla a{display:flex;gap:14px;align-items:flex-start;text-decoration:none;color:var(--tinta);background:var(--sup);
+  border:var(--b);border-radius:20px;padding:16px;transition:transform .2s ease,background-color .2s}
+.grilla a:hover{transform:translateY(-3px);background:var(--amarillo)}
+.grilla .n{flex:none;width:40px;height:40px;border-radius:50%;border:var(--b);background:var(--celeste);display:flex;align-items:center;justify-content:center;font-family:var(--titulos);font-weight:600;font-size:18px}
+.grilla b{display:block;font-family:var(--titulos);font-variation-settings:'SOFT' 100;font-weight:600;font-size:21px;line-height:1.1;margin:0 0 4px}
+.grilla small{font-size:14px;line-height:1.4;display:block}
+.grilla a.final{background:var(--rosa)}
+.grilla a.final .n{background:var(--amarillo)}
+
+/* barra superior dentro de una sección */
+.barra-sup{position:sticky;top:0;z-index:20;background:var(--sup);border-bottom:var(--b)}
+.barra-sup .ancho{display:flex;align-items:center;gap:12px;padding-top:10px;padding-bottom:10px}
+.barra-sup a{display:inline-flex;align-items:center;min-height:40px;font-size:14px;font-weight:500;color:var(--tinta);text-decoration:none;border:var(--b);border-radius:999px;padding:0 16px;background:var(--arena)}
+.barra-sup a:hover{background:var(--amarillo)}
+.barra-sup .pos{margin-left:auto;font-family:var(--etiqueta);font-size:14px;font-weight:500;text-transform:uppercase}
+.barra-sup .iso{display:none}
+
+/* pie de sección */
+.pasar{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:34px;padding-top:22px;border-top:1.5px dashed var(--tinta)}
+.pasar a{display:block;text-decoration:none;padding:14px 16px;border:var(--b);border-radius:16px;color:var(--tinta);background:var(--sup);transition:transform .2s}
+.pasar a:hover{transform:translateY(-2px)}
+.pasar a.sig{text-align:right;background:var(--tinta);color:var(--sup)}
+.pasar a small{display:block;font-size:13px;font-weight:500}
+.pasar a b{display:block;font-family:var(--titulos);font-variation-settings:'SOFT' 100;font-weight:600;font-size:19px;line-height:1.1;margin-top:3px}
+.pasar a.vacio{visibility:hidden}
+
+/* secciones */
+section.h{padding:34px 0 44px}
+section.h.roja{background:var(--rosa)}
+section.h.azul{background:var(--celeste)}
+.num{font-family:var(--etiqueta);font-size:15px;font-weight:500;text-transform:uppercase;margin:0 0 8px}
+h2{font-family:var(--titulos);font-variation-settings:'SOFT' 100;font-weight:600;font-size:clamp(30px,6.4vw,46px);line-height:1.02;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h3{font-family:var(--titulos);font-variation-settings:'SOFT' 100;font-weight:600;font-size:22px;margin:30px 0 12px}
+p{margin:0 0 12px;font-size:16px}
+.para{font-size:17px;margin:0 0 22px;max-width:620px}
+
+/* video */
+.video{background:var(--tinta);color:var(--sup);border-radius:20px;overflow:hidden;margin:0 0 8px}
+.video iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
+.video a.abrir{display:flex;align-items:center;gap:16px;padding:20px 18px;color:var(--sup);text-decoration:none}
+.video .play{flex:none;width:52px;height:52px;border-radius:50%;background:var(--amarillo);display:grid;place-items:center}
+.video .play:after{content:"";border-left:15px solid var(--tinta);border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:5px}
+.video b{display:block;font-family:var(--titulos);font-variation-settings:'SOFT' 100;font-weight:600;font-size:20px;line-height:1.15}
+.video small{font-size:13.5px;opacity:.85}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.links a{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:500;color:var(--tinta);text-decoration:none;padding:0 16px;border:var(--b);border-radius:999px;background:var(--sup)}
+.links a:hover{background:var(--amarillo)}
+
+.ejemplo a{display:flex;align-items:center;gap:14px;text-decoration:none;background:var(--sup);border:var(--b);border-radius:20px;padding:16px;color:var(--tinta);margin:0 0 10px}
+.ejemplo a:hover{background:var(--amarillo)}
+.ejemplo .lupa{flex:none;width:42px;height:42px;border-radius:50%;background:var(--celeste);border:var(--b);position:relative}
+.ejemplo .lupa:before{content:"";position:absolute;left:10px;top:9px;width:13px;height:13px;border:3px solid var(--tinta);border-radius:50%}
+.ejemplo .lupa:after{content:"";position:absolute;left:25px;top:25px;width:3px;height:9px;background:var(--tinta);transform:rotate(-45deg)}
+.ejemplo b{display:block;font-family:var(--titulos);font-weight:600;font-size:19px;line-height:1.15}
+.ejemplo small{font-size:13.5px}
+ol.pasos{list-style:none;counter-reset:p;padding:0;margin:0}
+ol.pasos li{counter-increment:p;position:relative;padding:2px 0 14px 46px;font-size:16px}
+ol.pasos li:before{content:counter(p);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;border:var(--b);background:var(--amarillo);display:flex;align-items:center;justify-content:center;font-family:var(--titulos);font-weight:600;font-size:15px}
+.ojo{background:var(--sup);border:var(--b);border-radius:16px;padding:14px 16px;font-size:15px;margin:8px 0 0}
+.roja .ojo,.azul .ojo{background:var(--sup)}
+
+/* copiables */
+.copia{background:var(--sup);border:var(--b);border-radius:16px;margin:0 0 12px;overflow:hidden;color:var(--tinta)}
+.copia .cab{display:flex;align-items:center;gap:10px;padding:8px 8px 8px 14px;background:var(--arena);border-bottom:var(--b)}
+.copia .cab span{font-family:var(--etiqueta);font-size:14px;font-weight:500;text-transform:uppercase}
+.copia pre{margin:0;padding:14px 15px;white-space:pre-wrap;overflow-wrap:anywhere;font-family:inherit;font-size:15.5px;line-height:1.6}
+.btn{margin-left:auto;cursor:pointer;font-family:inherit;font-size:14px;font-weight:500;min-height:40px;padding:0 16px;border:0;border-radius:999px;background:var(--tinta);color:var(--sup);white-space:nowrap;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ok{background:var(--verde)}
+.btn.s{background:var(--sup);color:var(--tinta);border:var(--b)}
+
+/* formulario */
+.form{display:grid;gap:14px;margin:0 0 16px}
+@media(min-width:620px){.form.dos{grid-template-columns:1fr 1fr}}
+label{display:block;font-size:14px;font-weight:600;margin:0 0 6px}
+input[type=text],input[type=tel]{width:100%;font-family:inherit;font-size:16px;min-height:48px;padding:0 14px;border:var(--b);border-radius:12px;background:var(--sup);color:var(--tinta)}
+.opc{display:flex;flex-wrap:wrap;gap:8px}
+.opc button{cursor:pointer;font-family:inherit;font-size:14px;font-weight:500;min-height:40px;padding:0 14px;border:var(--b);border-radius:999px;background:var(--sup);color:var(--tinta)}
+.opc button.on{background:var(--amarillo)}
+.relleno{background:var(--amarillo);font-weight:600;padding:0 4px;border-radius:4px}
+
+.donde{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr));gap:10px;margin:0 0 6px}
+.donde div{background:var(--sup);border:var(--b);border-radius:16px;padding:14px;font-size:14.5px}
+.donde b{display:block;font-family:var(--titulos);font-weight:600;font-size:20px;margin-bottom:4px}
+
+/* QR */
+.qrbox{display:flex;flex-wrap:wrap;gap:18px;align-items:center;background:var(--sup);border:var(--b);border-radius:20px;padding:16px}
+#qrImg{width:150px;height:150px;flex:none;display:grid;place-items:center;background:var(--arena);border-radius:12px;font-size:13px;text-align:center;padding:10px;font-weight:500}
+#qrImg img,#qrImg canvas{width:150px!important;height:150px!important}
+.qrbox .lado{flex:1;min-width:200px}
+.walink{font-size:14px;word-break:break-all;background:var(--arena);border-radius:10px;padding:10px 12px;margin:0 0 10px}
+
+/* posteos */
+details{background:var(--sup);border:var(--b);border-radius:16px;margin:0 0 10px;overflow:hidden}
+summary{cursor:pointer;min-height:56px;padding:12px 16px;font-family:var(--titulos);font-variation-settings:'SOFT' 100;font-weight:600;font-size:19px;list-style:none;display:flex;gap:10px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";flex:none;margin-left:auto;width:36px;height:36px;border-radius:50%;border:var(--b);background:var(--amarillo);display:flex;align-items:center;justify-content:center;font-size:20px;transition:transform .25s}
+details[open] summary:after{transform:rotate(45deg)}
+details .in{padding:0 16px 16px}
+.foto{font-size:14px;color:var(--suave);margin:6px 0 0}
+
+/* lista */
+.check{list-style:none;padding:0;margin:0}
+.check li{border-bottom:1.5px dashed rgba(27,42,74,.3)}
+.check label{display:flex;gap:12px;align-items:flex-start;padding:12px 2px;font-size:16px;font-weight:500;margin:0;cursor:pointer;min-height:44px}
+.check input{width:22px;height:22px;margin:1px 0 0;accent-color:var(--tinta);flex:none}
+.check input:checked+span{opacity:.55;text-decoration:line-through}
+.grupo{font-family:var(--etiqueta);font-size:15px;font-weight:500;text-transform:uppercase;margin:22px 0 2px}
+.avance{display:flex;align-items:baseline;gap:12px;margin:0 0 8px}
+.avance b{font-family:var(--titulos);font-weight:600;font-size:48px;line-height:1}
+.avance span{font-size:15px}
+.progreso{height:12px;background:var(--sup);border:var(--b);border-radius:999px;overflow:hidden;margin:0 0 8px}
+.progreso i{display:block;height:100%;background:var(--tinta);width:0;transition:width .4s}
+
+/* charla */
+.charla{margin:0 18px 18px;background:var(--coral);border:var(--b);border-radius:24px;padding:14px}
+.charla > div{background:var(--sup);border:var(--b);border-radius:16px;padding:22px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.charla h2{margin:0;font-size:clamp(26px,5vw,36px)}
+.charla p{margin:6px 0 0}
+.charla a{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:999px;background:var(--tinta);color:var(--sup);text-decoration:none;font-weight:500}
+
+footer{border-top:var(--b);background:var(--sup)}
+footer .ancho{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding-top:18px;padding-bottom:22px;font-size:13px}
+footer .iso{display:none}
+footer p{margin:0;font-size:13px}
+@media (max-width:480px){.marca{justify-content:space-between;padding-left:16px}.marca .linea{display:none}.logo{font-size:28px}.marca .pill{font-size:12px;padding:5px 10px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.reglas{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr));margin:0 0 6px;padding:0;list-style:none}
+.reglas li{background:var(--sup);border:var(--b);border-radius:16px;padding:14px;font-size:14.5px}
+.reglas b{display:block;font-family:var(--titulos);font-variation-settings:'SOFT' 100;font-weight:600;font-size:19px;line-height:1.15;margin-bottom:4px}
+.bloque{padding:30px 0 10px}
+.bloque.azul{background:var(--celeste);border-top:var(--b);border-bottom:var(--b);padding-bottom:30px}
+.filtros{display:flex;gap:8px;overflow-x:auto;padding:2px 0 12px;margin:0 0 4px;scrollbar-width:none}
+.filtros::-webkit-scrollbar{display:none}
+.filtros button{flex:none;cursor:pointer;font-family:inherit;font-size:14px;font-weight:500;min-height:44px;padding:0 16px;border:var(--b);border-radius:999px;background:var(--sup);color:var(--tinta)}
+.filtros button.on{background:var(--tinta);color:var(--sup)}
+details.des{border-left:10px solid var(--c)}
+details.des summary{font-family:var(--texto);font-size:16px}
+details.des summary .n{flex:none;width:36px;height:36px;border-radius:50%;border:var(--b);background:var(--c);display:flex;align-items:center;justify-content:center;font-family:var(--titulos);font-weight:600;font-size:16px}
+details.des summary .t b{display:block;font-family:var(--titulos);font-variation-settings:'SOFT' 100;font-weight:600;font-size:19px;line-height:1.15}
+details.des summary .t small{font-family:var(--etiqueta);font-size:13px;text-transform:uppercase;font-weight:500}
+.hecho-tag{display:none;flex:none;width:28px;height:28px;border-radius:50%;background:var(--verde);color:#fff;font-size:14px;align-items:center;justify-content:center}
+details.des.hecho .hecho-tag{display:flex}
+
+.para-d{font-size:16px}
+textarea{width:100%;font-family:inherit;font-size:16px;padding:12px 14px;border:var(--b);border-radius:12px;background:var(--sup);color:var(--tinta);resize:vertical}
+.lohice{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin:12px 0 0;cursor:pointer;font-size:15px}
+.lohice input{width:22px;height:22px;accent-color:var(--tinta)}
+.oculto{display:none}
+</style>
+</head>
+<body>
+<div class="hoja">
+<nav class="marca" aria-label="La Libretita"><a class="logo" href="../">La Libretita</a><span class="linea" aria-hidden="true"></span><span class="pill">Herramienta gratis</span></nav>
+<header class="tapa" style="background:var(--manteca)"><div class="ancho">
+  <p class="kicker">Inteligencia artificial · 15 desafíos</p>
+  <h1>Desafíos con IA para tu emprendimiento</h1>
+  <p class="intro">Pedidos listos para copiar y pegar en la IA que tengas en el celular. Completás tus datos, tocás copiar y en minutos tenés un presupuesto, un mensaje o un plan. Sin saber nada de tecnología.</p>
+</div></header>
+
+<section class="bloque"><div class="ancho">
+  <p class="num">Antes de arrancar</p>
+  <h2>Dónde pegar los pedidos</h2>
+  <div class="donde">
+    <div><b>Meta AI</b>El círculo azul dentro de WhatsApp. No tenés que bajar nada.</div>
+    <div><b>ChatGPT</b>App gratis o chatgpt.com</div>
+    <div><b>Gemini</b>App de Google o gemini.google.com</div>
+  </div>
+  <h3>Cuatro reglas de oro</h3>
+  <ul class="reglas">
+    <li><b>No le creas todo</b>Revisá siempre números, fechas y datos. A veces se equivoca con seguridad.</li>
+    <li><b>Cuidá tus datos</b>Nunca le pases contraseñas, DNI, CBU ni datos de tus clientes.</li>
+    <li><b>Pedile de nuevo</b>Si no te gusta, decile "más corto", "más simple" o "como hablo yo".</li>
+    <li><b>Vos decidís</b>La IA te ayuda a pensar y a escribir. La última palabra es tuya.</li>
+  </ul>
+</div></section>
+
+<section class="bloque azul" aria-labelledby="t-des"><div class="ancho">
+  <p class="num">Elegí uno y animate</p>
+  <h2 id="t-des">Los desafíos</h2>
+  <div class="avance"><b id="cuenta">0</b><span>de 15 desafíos hechos</span></div>
+  <div class="progreso" role="progressbar" aria-label="Desafíos hechos" aria-valuemin="0" aria-valuemax="15" aria-valuenow="0"><i id="barra"></i></div>
+  <p style="font-size:14px;margin:0 0 18px">Tu avance queda guardado en este celular.</p>
+  <div class="filtros" role="group" aria-label="Filtrar por tema"><button type="button" class="on" data-f="todos">Todos</button><button type="button" data-f="arrancar">Para arrancar</button><button type="button" data-f="vender">Vender más</button><button type="button" data-f="numeros">Tus números</button><button type="button" data-f="verte">Que te vean</button><button type="button" data-f="orden">Organizarte</button></div>
+  <details class="des" id="charla" data-cat="arrancar" style="--c:#A9C8E8">
+<summary><span class="n">1</span><span class="t"><b>Tu primera charla con la IA</b><small>Para arrancar · 5 min</small></span><span class="hecho-tag" aria-hidden="true">✓</span></summary>
+<div class="in">
+<p class="para-d">Que la IA conozca tu negocio antes de pedirle nada. Es el mejor punto de partida para todos los demás desafíos.</p>
+<div class="form dos"><div><label for="charla-rubro">Qué hacés</label><input type="text" id="charla-rubro" data-k="rubro" placeholder="Ej: plomería, pastelería, diseño de uñas"></div><div><label for="charla-zona">Dónde trabajás</label><input type="text" id="charla-zona" data-k="zona" placeholder="Ej: zona norte, Córdoba capital"></div></div>
+<div class="copia"><div class="cab"><span>Pedido para la IA</span><button class="btn" type="button">Copiar</button></div><pre data-tpl="Hola. Tengo un emprendimiento de {rubro} en {zona}.
+Quiero que seas mi asistente de negocio. Hacé de cuenta que sos un consultor que me conoce desde hoy: haceme 5 preguntas, DE A UNA y esperando mi respuesta, para entender cómo funciona mi negocio.
+Al final, resumime en 5 líneas lo que entendiste y decime en qué tres cosas me podrías ayudar.">Hola. Tengo un emprendimiento de <span class="relleno">[qué hacés]</span> en <span class="relleno">[dónde trabajás]</span>.
+Quiero que seas mi asistente de negocio. Hacé de cuenta que sos un consultor que me conoce desde hoy: haceme 5 preguntas, DE A UNA y esperando mi respuesta, para entender cómo funciona mi negocio.
+Al final, resumime en 5 líneas lo que entendiste y decime en qué tres cosas me podrías ayudar.</pre></div>
+<p class="ojo"><b>Guardá esa conversación.</b> Si seguís pidiéndole cosas en el mismo chat, ya te conoce y las respuestas salen mucho mejor.</p>
+<label class="lohice"><input type="checkbox" data-id="charla"> <span>¡Lo hice!</span></label>
+</div>
+</details><details class="des" id="audio" data-cat="arrancar" style="--c:#A9C8E8">
+<summary><span class="n">2</span><span class="t"><b>Hablale en vez de escribir</b><small>Para arrancar · 5 min</small></span><span class="hecho-tag" aria-hidden="true">✓</span></summary>
+<div class="in">
+<p class="para-d">No hace falta tipear: la IA entiende audios. Ideal para descargar la cabeza un lunes a la mañana.</p>
+
+<div class="copia"><div class="cab"><span>Pedido para la IA</span><button class="btn" type="button">Copiar</button></div><pre data-tpl="Te voy a contar por audio todo lo que tengo pendiente esta semana, todo mezclado.
+Cuando termine, ordenalo en una lista: primero lo urgente, después lo que me trae plata y al final lo que puede esperar.
+Si algo no se entiende, preguntame antes de inventar.">Te voy a contar por audio todo lo que tengo pendiente esta semana, todo mezclado.
+Cuando termine, ordenalo en una lista: primero lo urgente, después lo que me trae plata y al final lo que puede esperar.
+Si algo no se entiende, preguntame antes de inventar.</pre></div>
+<p class="ojo">Pegá este pedido, tocá el <b>micrófono</b> de la app y hablá como si le contaras a alguien de confianza. En Meta AI de WhatsApp funciona igual que un audio.</p>
+<label class="lohice"><input type="checkbox" data-id="audio"> <span>¡Lo hice!</span></label>
+</div>
+</details><details class="des" id="presupuesto" data-cat="vender" style="--c:#F0A9D2">
+<summary><span class="n">3</span><span class="t"><b>Un presupuesto prolijo en 5 minutos</b><small>Vender más · 10 min</small></span><span class="hecho-tag" aria-hidden="true">✓</span></summary>
+<div class="in">
+<p class="para-d">Pasar de "te paso el precio por audio" a un presupuesto claro que da confianza y evita malentendidos.</p>
+<div class="form"><div><label for="presupuesto-rubro">Qué hacés</label><input type="text" id="presupuesto-rubro" data-k="rubro" placeholder="Ej: pintura de interiores"></div><div><label for="presupuesto-trabajo">Qué te pidieron</label><input type="text" id="presupuesto-trabajo" data-k="trabajo" placeholder="Ej: pintar un living de 4x5 m"></div><div><label for="presupuesto-items">Ítems y precios</label><textarea id="presupuesto-items" data-k="items" rows="3" placeholder="Ej: mano de obra $180.000, materiales $95.000"></textarea></div></div>
+<div class="copia"><div class="cab"><span>Pedido para la IA</span><button class="btn" type="button">Copiar</button></div><pre data-tpl="Armame un presupuesto prolijo para mandar por WhatsApp. Me dedico a {rubro}.
+El trabajo es: {trabajo}.
+Estos son los ítems con su precio: {items}.
+Incluí: detalle por ítem, total, qué incluye y qué no, forma de pago, validez del presupuesto (15 días) y tiempo estimado de trabajo.
+No cambies ni inventes precios. Tono amable y claro.">Armame un presupuesto prolijo para mandar por WhatsApp. Me dedico a <span class="relleno">[qué hacés]</span>.
+El trabajo es: <span class="relleno">[qué te pidieron]</span>.
+Estos son los ítems con su precio: <span class="relleno">[ítems y precios]</span>.
+Incluí: detalle por ítem, total, qué incluye y qué no, forma de pago, validez del presupuesto (15 días) y tiempo estimado de trabajo.
+No cambies ni inventes precios. Tono amable y claro.</pre></div>
+<p class="ojo">Los números los ponés vos. Si no sabés bien cuánto te cuesta cada trabajo, primero pasá por la <a href="costos.html">calculadora de costos</a>.</p>
+<label class="lohice"><input type="checkbox" data-id="presupuesto"> <span>¡Lo hice!</span></label>
+</div>
+</details><details class="des" id="seguimiento" data-cat="vender" style="--c:#F0A9D2">
+<summary><span class="n">4</span><span class="t"><b>Presupuestos que no responden</b><small>Vender más · 5 min</small></span><span class="hecho-tag" aria-hidden="true">✓</span></summary>
+<div class="in">
+<p class="para-d">Muchos trabajos se pierden porque nadie vuelve a escribir. Tres mensajes listos para no quedar en el olvido.</p>
+<div class="form dos"><div><label for="seguimiento-cliente">Nombre del cliente</label><input type="text" id="seguimiento-cliente" data-k="cliente" placeholder="Ej: Laura"></div><div><label for="seguimiento-trabajo">Qué le presupuestaste</label><input type="text" id="seguimiento-trabajo" data-k="trabajo" placeholder="Ej: arreglo de la pérgola"></div><div><label for="seguimiento-dias">Hace cuántos días</label><input type="text" id="seguimiento-dias" data-k="dias" placeholder="Ej: 5"></div></div>
+<div class="copia"><div class="cab"><span>Pedido para la IA</span><button class="btn" type="button">Copiar</button></div><pre data-tpl="Le mandé un presupuesto a {cliente} por {trabajo} hace {dias} días y no me respondió.
+Escribime 3 mensajes cortos de seguimiento para WhatsApp: uno para mandar hoy, otro para una semana después y uno último de cierre.
+Que no suenen desesperados ni insistentes, y que le den una buena razón para responder.">Le mandé un presupuesto a <span class="relleno">[nombre del cliente]</span> por <span class="relleno">[qué le presupuestaste]</span> hace <span class="relleno">[hace cuántos días]</span> días y no me respondió.
+Escribime 3 mensajes cortos de seguimiento para WhatsApp: uno para mandar hoy, otro para una semana después y uno último de cierre.
+Que no suenen desesperados ni insistentes, y que le den una buena razón para responder.</pre></div>
+<p class="ojo">Agendá los otros dos mensajes en el celular apenas mandes el primero, así no te los olvidás.</p>
+<label class="lohice"><input type="checkbox" data-id="seguimiento"> <span>¡Lo hice!</span></label>
+</div>
+</details><details class="des" id="reclamo" data-cat="vender" style="--c:#F0A9D2">
+<summary><span class="n">5</span><span class="t"><b>Responder un reclamo sin calentarte</b><small>Vender más · 10 min</small></span><span class="hecho-tag" aria-hidden="true">✓</span></summary>
+<div class="in">
+<p class="para-d">Cuando un cliente se enoja, la respuesta puede salvar (o perder) la relación. La IA te ayuda a contestar con calma.</p>
+<div class="form"><div><label for="reclamo-mensaje">Qué te escribió</label><textarea id="reclamo-mensaje" data-k="mensaje" rows="3" placeholder="Pegá acá el mensaje del cliente"></textarea></div></div>
+<div class="copia"><div class="cab"><span>Pedido para la IA</span><button class="btn" type="button">Copiar</button></div><pre data-tpl="Un cliente me escribió esto:
+&quot;{mensaje}&quot;
+Ayudame a responderle. Primero decime en una línea qué es lo que realmente le molesta.
+Después dame una respuesta tranquila y profesional que: reconozca lo que pasó, no eche culpas y proponga una solución concreta. Corta, para WhatsApp.">Un cliente me escribió esto:
+&quot;<span class="relleno">[qué te escribió]</span>&quot;
+Ayudame a responderle. Primero decime en una línea qué es lo que realmente le molesta.
+Después dame una respuesta tranquila y profesional que: reconozca lo que pasó, no eche culpas y proponga una solución concreta. Corta, para WhatsApp.</pre></div>
+<p class="ojo"><b>Leela en voz alta antes de mandarla.</b> Si estás enojado, esperá una hora: la respuesta va a estar ahí igual.</p>
+<label class="lohice"><input type="checkbox" data-id="reclamo"> <span>¡Lo hice!</span></label>
+</div>
+</details><details class="des" id="faq" data-cat="vender" style="--c:#F0A9D2">
+<summary><span class="n">6</span><span class="t"><b>Tus respuestas rápidas</b><small>Vender más · 15 min</small></span><span class="hecho-tag" aria-hidden="true">✓</span></summary>
+<div class="in">
+<p class="para-d">Dejar escritas las respuestas a lo que siempre te preguntan, para contestar en segundos.</p>
+<div class="form"><div><label for="faq-rubro">Qué hacés</label><input type="text" id="faq-rubro" data-k="rubro" placeholder="Ej: catering para eventos"></div></div>
+<div class="copia"><div class="cab"><span>Pedido para la IA</span><button class="btn" type="button">Copiar</button></div><pre data-tpl="Me dedico a {rubro}. Haceme una lista de las 10 preguntas que más suelen hacer los clientes antes de contratar algo como lo mío.
+Después preguntame de a una cómo las respondo yo, y con mis respuestas armá respuestas rápidas para WhatsApp Business (máximo 3 líneas cada una).">Me dedico a <span class="relleno">[qué hacés]</span>. Haceme una lista de las 10 preguntas que más suelen hacer los clientes antes de contratar algo como lo mío.
+Después preguntame de a una cómo las respondo yo, y con mis respuestas armá respuestas rápidas para WhatsApp Business (máximo 3 líneas cada una).</pre></div>
+<p class="ojo">Cargalas como respuestas rápidas en WhatsApp Business. En la <a href="comunicacion.html#whatsapp">caja de comunicación</a> te mostramos cómo.</p>
+<label class="lohice"><input type="checkbox" data-id="faq"> <span>¡Lo hice!</span></label>
+</div>
+</details><details class="des" id="gastos" data-cat="numeros" style="--c:#EDE77E">
+<summary><span class="n">7</span><span class="t"><b>Ordená los gastos del mes</b><small>Tus números · 15 min</small></span><span class="hecho-tag" aria-hidden="true">✓</span></summary>
+<div class="in">
+<p class="para-d">Saber en qué se te va la plata, sin pelearte con una planilla.</p>
+<div class="form"><div><label for="gastos-gastos">Tus gastos, como los tengas anotados</label><textarea id="gastos-gastos" data-k="gastos" rows="3" placeholder="Ej: nafta 30 mil, pinceles 12 mil, alquiler del depósito 150 mil..."></textarea></div></div>
+<div class="copia"><div class="cab"><span>Pedido para la IA</span><button class="btn" type="button">Copiar</button></div><pre data-tpl="Te paso mis gastos del mes, desordenados:
+{gastos}
+Ordenalos en una tabla con tres columnas: concepto, categoría (materiales, herramientas, transporte, servicios, personal, otros) y monto.
+Al final sumá cada categoría y decime en cuál se me va más la plata.
+No inventes montos: si algo no tiene monto, marcalo como &quot;falta&quot;.">Te paso mis gastos del mes, desordenados:
+<span class="relleno">[tus gastos, como los tengas anotados]</span>
+Ordenalos en una tabla con tres columnas: concepto, categoría (materiales, herramientas, transporte, servicios, personal, otros) y monto.
+Al final sumá cada categoría y decime en cuál se me va más la plata.
+No inventes montos: si algo no tiene monto, marcalo como &quot;falta&quot;.</pre></div>
+<p class="ojo">También podés <b>sacarles foto a los tickets</b> y subirlas al chat. Revisá siempre que las sumas den bien.</p>
+<label class="lohice"><input type="checkbox" data-id="gastos"> <span>¡Lo hice!</span></label>
+</div>
+</details><details class="des" id="planilla" data-cat="numeros" style="--c:#EDE77E">
+<summary><span class="n">8</span><span class="t"><b>Tu primera planilla de ingresos y egresos</b><small>Tus números · 20 min</small></span><span class="hecho-tag" aria-hidden="true">✓</span></summary>
+<div class="in">
+<p class="para-d">Armar una planilla simple en Google Sheets aunque nunca hayas usado una.</p>
+
+<div class="copia"><div class="cab"><span>Pedido para la IA</span><button class="btn" type="button">Copiar</button></div><pre data-tpl="Quiero llevar los números de mi negocio en Google Sheets y nunca armé una planilla.
+Explicame paso a paso, como para alguien que nunca usó una, cómo armar una planilla con: fecha, concepto, ingreso, egreso y saldo.
+Decime exactamente qué escribir en cada celda, incluidas las fórmulas, y cómo ver el total de cada mes.
+Andá de a un paso y esperá a que te diga &quot;listo&quot; para seguir.">Quiero llevar los números de mi negocio en Google Sheets y nunca armé una planilla.
+Explicame paso a paso, como para alguien que nunca usó una, cómo armar una planilla con: fecha, concepto, ingreso, egreso y saldo.
+Decime exactamente qué escribir en cada celda, incluidas las fórmulas, y cómo ver el total de cada mes.
+Andá de a un paso y esperá a que te diga &quot;listo&quot; para seguir.</pre></div>
+<p class="ojo">Hacelo con la compu o la tablet al lado del celular: un paso, lo probás, "listo", y sigue.</p>
+<label class="lohice"><input type="checkbox" data-id="planilla"> <span>¡Lo hice!</span></label>
+</div>
+</details><details class="des" id="conviene" data-cat="numeros" style="--c:#EDE77E">
+<summary><span class="n">9</span><span class="t"><b>¿Me conviene?</b><small>Tus números · 15 min</small></span><span class="hecho-tag" aria-hidden="true">✓</span></summary>
+<div class="in">
+<p class="para-d">Pensar una decisión con la cabeza fría: subir precios, comprar una herramienta, tomar un trabajo grande.</p>
+<div class="form dos"><div><label for="conviene-a">Opción A</label><input type="text" id="conviene-a" data-k="a" placeholder="Ej: subir mis precios un 15%"></div><div><label for="conviene-b">Opción B</label><input type="text" id="conviene-b" data-k="b" placeholder="Ej: mantenerlos y buscar más clientes"></div></div>
+<div class="copia"><div class="cab"><span>Pedido para la IA</span><button class="btn" type="button">Copiar</button></div><pre data-tpl="Estoy por decidir entre dos opciones:
+A) {a}
+B) {b}
+Ayudame a pensarlo. Haceme las preguntas que necesites sobre mis números, de a una.
+Después armá una tabla con pros, contras y riesgos de cada opción.
+No decidas por mí: mostrame qué tendría que pasar para que cada opción me convenga.">Estoy por decidir entre dos opciones:
+A) <span class="relleno">[opción a]</span>
+B) <span class="relleno">[opción b]</span>
+Ayudame a pensarlo. Haceme las preguntas que necesites sobre mis números, de a una.
+Después armá una tabla con pros, contras y riesgos de cada opción.
+No decidas por mí: mostrame qué tendría que pasar para que cada opción me convenga.</pre></div>
+<p class="ojo">La IA te ordena la cabeza, pero la decisión es tuya. Si es algo grande, charlalo también con alguien de confianza.</p>
+<label class="lohice"><input type="checkbox" data-id="conviene"> <span>¡Lo hice!</span></label>
+</div>
+</details><details class="des" id="mes" data-cat="verte" style="--c:#FF8A6B">
+<summary><span class="n">10</span><span class="t"><b>Un mes de posteos en 20 minutos</b><small>Que te vean · 20 min</small></span><span class="hecho-tag" aria-hidden="true">✓</span></summary>
+<div class="in">
+<p class="para-d">Dejar de pensar "¿qué subo hoy?" todos los días.</p>
+<div class="form dos"><div><label for="mes-rubro">Qué hacés</label><input type="text" id="mes-rubro" data-k="rubro" placeholder="Ej: carpintería a medida"></div><div><label for="mes-red">Dónde publicás</label><input type="text" id="mes-red" data-k="red" placeholder="Ej: Instagram"></div></div>
+<div class="copia"><div class="cab"><span>Pedido para la IA</span><button class="btn" type="button">Copiar</button></div><pre data-tpl="Me dedico a {rubro} y quiero publicar en {red} 2 veces por semana durante un mes.
+Armame un calendario de 8 posteos mezclando: trabajos terminados, un antes y después, un consejo útil para clientes, quién está detrás del negocio y una invitación a pedir presupuesto.
+Para cada uno: día, idea, qué foto o video sacar con el celular y el texto (corto, sin llenarlo de hashtags).">Me dedico a <span class="relleno">[qué hacés]</span> y quiero publicar en <span class="relleno">[dónde publicás]</span> 2 veces por semana durante un mes.
+Armame un calendario de 8 posteos mezclando: trabajos terminados, un antes y después, un consejo útil para clientes, quién está detrás del negocio y una invitación a pedir presupuesto.
+Para cada uno: día, idea, qué foto o video sacar con el celular y el texto (corto, sin llenarlo de hashtags).</pre></div>
+<p class="ojo">Sacá todas las fotos de la semana de una vez y dejá los posteos programados desde Meta Business Suite.</p>
+<label class="lohice"><input type="checkbox" data-id="mes"> <span>¡Lo hice!</span></label>
+</div>
+</details><details class="des" id="foto" data-cat="verte" style="--c:#FF8A6B">
+<summary><span class="n">11</span><span class="t"><b>De la foto al posteo</b><small>Que te vean · 10 min</small></span><span class="hecho-tag" aria-hidden="true">✓</span></summary>
+<div class="in">
+<p class="para-d">Convertir una foto de un trabajo terminado en un posteo que cuente algo.</p>
+<div class="form"><div><label for="foto-datos">Contame del trabajo</label><textarea id="foto-datos" data-k="datos" rows="3" placeholder="Ej: baño completo en Pilar, 3 semanas, la clienta quería algo luminoso"></textarea></div></div>
+<div class="copia"><div class="cab"><span>Pedido para la IA</span><button class="btn" type="button">Copiar</button></div><pre data-tpl="Te paso una foto de un trabajo que hice. Datos: {datos}.
+Escribime 3 textos cortos para publicarla: uno contando el antes y el después, otro con un consejo relacionado y otro invitando a pedir presupuesto.
+Usá un tono cercano y no exageres: solo lo que yo te conté.">Te paso una foto de un trabajo que hice. Datos: <span class="relleno">[contame del trabajo]</span>.
+Escribime 3 textos cortos para publicarla: uno contando el antes y el después, otro con un consejo relacionado y otro invitando a pedir presupuesto.
+Usá un tono cercano y no exageres: solo lo que yo te conté.</pre></div>
+<p class="ojo">Adjuntá la foto en el chat junto con el pedido. <b>Ojo:</b> no publiques caras de clientes ni direcciones sin su permiso.</p>
+<label class="lohice"><input type="checkbox" data-id="foto"> <span>¡Lo hice!</span></label>
+</div>
+</details><details class="des" id="resena" data-cat="verte" style="--c:#FF8A6B">
+<summary><span class="n">12</span><span class="t"><b>Contestar reseñas (las buenas y las otras)</b><small>Que te vean · 5 min</small></span><span class="hecho-tag" aria-hidden="true">✓</span></summary>
+<div class="in">
+<p class="para-d">Responder las reseñas de Google muestra que hay alguien atrás y suma confianza, sobre todo cuando son malas.</p>
+<div class="form"><div><label for="resena-resena">La reseña</label><textarea id="resena-resena" data-k="resena" rows="3" placeholder="Pegá acá lo que te escribieron"></textarea></div></div>
+<div class="copia"><div class="cab"><span>Pedido para la IA</span><button class="btn" type="button">Copiar</button></div><pre data-tpl="Me dejaron esta reseña en Google:
+&quot;{resena}&quot;
+Escribime una respuesta pública, corta y amable. Si es buena, agradecé de forma personal (no genérica).
+Si es mala, reconocé lo que pasó sin discutir, ofrecé seguir la charla por privado y mostrá que me importa.">Me dejaron esta reseña en Google:
+&quot;<span class="relleno">[la reseña]</span>&quot;
+Escribime una respuesta pública, corta y amable. Si es buena, agradecé de forma personal (no genérica).
+Si es mala, reconocé lo que pasó sin discutir, ofrecé seguir la charla por privado y mostrá que me importa.</pre></div>
+<p class="ojo">¿Todavía no tenés reseñas? En la <a href="comunicacion.html#resenas">caja de comunicación</a> hay mensajes para pedirlas.</p>
+<label class="lohice"><input type="checkbox" data-id="resena"> <span>¡Lo hice!</span></label>
+</div>
+</details><details class="des" id="ayudante" data-cat="orden" style="--c:#E6DFD0">
+<summary><span class="n">13</span><span class="t"><b>Enseñale a tu ayudante</b><small>Organizarte · 20 min</small></span><span class="hecho-tag" aria-hidden="true">✓</span></summary>
+<div class="in">
+<p class="para-d">Sacar de tu cabeza cómo hacés una tarea para que otra persona la pueda hacer sin vos.</p>
+<div class="form"><div><label for="ayudante-tarea">Qué tarea</label><input type="text" id="ayudante-tarea" data-k="tarea" placeholder="Ej: preparar un pedido para enviar"></div></div>
+<div class="copia"><div class="cab"><span>Pedido para la IA</span><button class="btn" type="button">Copiar</button></div><pre data-tpl="Quiero enseñarle a otra persona a hacer esta tarea de mi negocio: {tarea}.
+Haceme preguntas, de a una, sobre cómo la hago yo.
+Con mis respuestas armá un instructivo paso a paso, con lo que no se puede olvidar y los errores más comunes. Que se pueda leer cómodo en el celular.">Quiero enseñarle a otra persona a hacer esta tarea de mi negocio: <span class="relleno">[qué tarea]</span>.
+Haceme preguntas, de a una, sobre cómo la hago yo.
+Con mis respuestas armá un instructivo paso a paso, con lo que no se puede olvidar y los errores más comunes. Que se pueda leer cómodo en el celular.</pre></div>
+<p class="ojo">Probalo: dale el instructivo a alguien y mirá dónde se traba. Ahí es donde hay que explicar mejor.</p>
+<label class="lohice"><input type="checkbox" data-id="ayudante"> <span>¡Lo hice!</span></label>
+</div>
+</details><details class="des" id="papel" data-cat="orden" style="--c:#E6DFD0">
+<summary><span class="n">14</span><span class="t"><b>Entender un papel difícil</b><small>Organizarte · 10 min</small></span><span class="hecho-tag" aria-hidden="true">✓</span></summary>
+<div class="in">
+<p class="para-d">Un contrato, una factura rara o una notificación que no se entiende, explicado en palabras simples.</p>
+<div class="form"><div><label for="papel-texto">El texto</label><textarea id="papel-texto" data-k="texto" rows="3" placeholder="Pegá acá el texto (sin datos personales)"></textarea></div></div>
+<div class="copia"><div class="cab"><span>Pedido para la IA</span><button class="btn" type="button">Copiar</button></div><pre data-tpl="Te pego un texto que no termino de entender:
+&quot;{texto}&quot;
+Explicámelo en palabras simples. Decime: de qué se trata, a qué me compromete, qué fechas y montos aparecen, y qué preguntas debería hacerle a un contador o abogado antes de firmar o responder.">Te pego un texto que no termino de entender:
+&quot;<span class="relleno">[el texto]</span>&quot;
+Explicámelo en palabras simples. Decime: de qué se trata, a qué me compromete, qué fechas y montos aparecen, y qué preguntas debería hacerle a un contador o abogado antes de firmar o responder.</pre></div>
+<p class="ojo"><b>Antes de pegarlo, borrá</b> DNI, CUIT, números de cuenta y datos de otras personas. La IA te ayuda a entender, pero no reemplaza a un profesional.</p>
+<label class="lohice"><input type="checkbox" data-id="papel"> <span>¡Lo hice!</span></label>
+</div>
+</details><details class="des" id="asistente" data-cat="orden" style="--c:#E6DFD0">
+<summary><span class="n">15</span><span class="t"><b>Desafío final: tu asistente a medida</b><small>Organizarte · 10 min</small></span><span class="hecho-tag" aria-hidden="true">✓</span></summary>
+<div class="in">
+<p class="para-d">Que la IA ya sepa quién sos cada vez que le pidas algo, sin tener que explicarle todo de nuevo.</p>
+<div class="form dos"><div><label for="asistente-rubro">Qué hacés</label><input type="text" id="asistente-rubro" data-k="rubro" placeholder="Ej: peluquería canina a domicilio"></div><div><label for="asistente-clientes">Quiénes son tus clientes</label><input type="text" id="asistente-clientes" data-k="clientes" placeholder="Ej: familias con perros de zona oeste"></div><div><label for="asistente-tono">Cómo hablás</label><input type="text" id="asistente-tono" data-k="tono" placeholder="Ej: cercano, de vos, con humor"></div></div>
+<div class="copia"><div class="cab"><span>Pedido para la IA</span><button class="btn" type="button">Copiar</button></div><pre data-tpl="A partir de ahora, cada vez que te pida algo de mi negocio tené en cuenta esto:
+- Me dedico a {rubro}.
+- Mis clientes son {clientes}.
+- Hablo de forma {tono}.
+- Si te falta información, preguntame antes de inventar.
+- Nunca inventes precios, datos ni resultados.
+Confirmame con un &quot;listo&quot; que lo tenés en cuenta.">A partir de ahora, cada vez que te pida algo de mi negocio tené en cuenta esto:
+- Me dedico a <span class="relleno">[qué hacés]</span>.
+- Mis clientes son <span class="relleno">[quiénes son tus clientes]</span>.
+- Hablo de forma <span class="relleno">[cómo hablás]</span>.
+- Si te falta información, preguntame antes de inventar.
+- Nunca inventes precios, datos ni resultados.
+Confirmame con un &quot;listo&quot; que lo tenés en cuenta.</pre></div>
+<p class="ojo">En ChatGPT podés pegarlo en <b>Configuración → Personalización</b> para que lo recuerde siempre. En otras apps, guardalo en una nota y pegalo al empezar cada chat.</p>
+<label class="lohice"><input type="checkbox" data-id="asistente"> <span>¡Lo hice!</span></label>
+</div>
+</details>
+</div></section>
+
+<aside class="charla" aria-labelledby="t-charla" style="margin-top:18px"><div>
+  <div><h2 id="t-charla">¿Lo vemos juntos?</h2><p>Talleres de IA para tu equipo o una mentoría para sumarla a tu negocio. Mery &amp; Lula.</p></div>
+  <a href="../#contacto">Escribinos →</a>
+</div></aside>
+<section class="bloque" style="padding-top:0"><div class="ancho">
+  <p class="num">Seguí con otra herramienta</p>
+  <nav class="grilla" aria-label="Otras herramientas">
+    <a href="autodiagnostico.html"><span class="n">1</span><span><b>Autodiagnóstico</b><small>Mirá cómo está tu negocio en 3 minutos.</small></span></a>
+    <a href="costos.html"><span class="n">2</span><span><b>Calculadora de costos</b><small>Sacá tus números y definí tu precio.</small></span></a>
+    <a href="comunicacion.html"><span class="n">3</span><span><b>Caja de comunicación</b><small>Logo, flyers, WhatsApp y Google con IA.</small></span></a>
+  </nav>
+</div></section>
+<footer><div class="ancho"><p>La Libretita · Mentorías, talleres y comunicación</p><a href="../">lalibretita.com</a></div></footer>
+</div>
+
+<script>
+const KEY="ll_desafios_v1";
+let hechos={};
+try{hechos=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
+const guardar=()=>{try{localStorage.setItem(KEY,JSON.stringify(hechos))}catch(e){}};
+const esc=s=>s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+
+/* arma cada pedido con lo que escribiste */
+document.querySelectorAll("details.des").forEach(d=>{
+  const pre=d.querySelector("pre"), tpl=pre.dataset.tpl, campos=[...d.querySelectorAll("[data-k]")];
+  const armar=()=>{
+    let t=esc(tpl);
+    campos.forEach(c=>{
+      const lab=d.querySelector(`label[for="${c.id}"]`).textContent.toLowerCase();
+      const v=c.value.trim();
+      t=t.split("{"+c.dataset.k+"}").join(v?esc(v):`<span class="relleno">[${esc(lab)}]</span>`);
+    });
+    pre.innerHTML=t;
+  };
+  campos.forEach(c=>c.addEventListener("input",armar));
+  const cb=d.querySelector(".lohice input");
+  cb.checked=!!hechos[cb.dataset.id]; d.classList.toggle("hecho",cb.checked);
+  cb.addEventListener("change",()=>{hechos[cb.dataset.id]=cb.checked;d.classList.toggle("hecho",cb.checked);guardar();contar()});
+});
+
+function contar(){
+  const n=Object.values(hechos).filter(Boolean).length;
+  document.getElementById("cuenta").textContent=n;
+  document.getElementById("barra").style.width=(n/15*100)+"%";
+  document.querySelector(".progreso").setAttribute("aria-valuenow",n);
+}
+contar();
+
+/* copiar */
+async function copiar(txt,btn){
+  try{await navigator.clipboard.writeText(txt)}
+  catch(e){const t=document.createElement("textarea");t.value=txt;document.body.appendChild(t);t.select();document.execCommand("copy");t.remove()}
+  const o=btn.textContent;btn.textContent="¡Copiado!";btn.classList.add("ok");
+  setTimeout(()=>{btn.textContent=o;btn.classList.remove("ok")},1600);
+}
+document.querySelectorAll(".copia .btn").forEach(b=>b.addEventListener("click",()=>copiar(b.closest(".copia").querySelector("pre").innerText.trim(),b)));
+
+/* filtros */
+document.querySelectorAll(".filtros button").forEach(b=>b.addEventListener("click",()=>{
+  document.querySelectorAll(".filtros button").forEach(x=>x.classList.toggle("on",x===b));
+  document.querySelectorAll("details.des").forEach(d=>d.classList.toggle("oculto",b.dataset.f!=="todos"&&d.dataset.cat!==b.dataset.f));
+}));
+
+/* si llegás con #desafio, se abre */
+if(location.hash){const d=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(d&&d.matches("details.des"))d.open=true}
+</script>
+</body>
+</html>

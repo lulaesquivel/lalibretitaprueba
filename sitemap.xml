@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://lalibretita.com/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://lalibretita.com/programas.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lalibretita.com/herramientas/autodiagnostico.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://lalibretita.com/herramientas/costos.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://lalibretita.com/herramientas/comunicacion.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://lalibretita.com/herramientas/desafios-ia.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+</urlset>
